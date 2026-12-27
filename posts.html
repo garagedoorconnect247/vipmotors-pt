@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>פוסטים לדוגמה לפייסבוק | VIP MOTORS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#170f2b;--gold:#7c3aed;--bg:#f1eff8;--mut:#676280;--line:#e4e1ee}
+*{box-sizing:border-box}
+body{margin:0;font-family:Rubik,Arial,sans-serif;background:var(--bg);color:#1b1d21;line-height:1.55}
+header{background:var(--ink);color:#fff;padding:26px 18px;text-align:center}
+header h1{margin:0 0 6px;font-size:1.7rem;font-weight:900}
+header h1 span{color:var(--gold)}
+header p{margin:0 auto;max-width:560px;color:#cfd1d5}
+header a{display:inline-block;margin-top:14px;background:var(--gold);color:#fff;font-weight:700;text-decoration:none;padding:9px 18px;border-radius:10px}
+main{max-width:520px;margin:0 auto;padding:22px 14px 50px}
+.day{font-weight:700;color:var(--mut);margin:22px 4px 8px;font-size:.92rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(18,20,23,.07)}
+.top{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.av{width:42px;height:42px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.1rem}
+.top b{display:block;line-height:1.2}
+.top small{color:var(--mut)}
+.txt{padding:0 14px 12px;white-space:pre-line}
+.post img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#e4e1dc}
+.acts{display:flex;justify-content:space-around;padding:10px;border-top:1px solid var(--line);color:var(--mut);font-weight:500;font-size:.92rem}
+footer{text-align:center;color:var(--mut);font-size:.88rem;padding:0 18px 40px}
+</style>
+</head>
+<body>
+<header>
+ <h1>שבוע של פוסטים <span>לדוגמה</span></h1>
+ <p>כך ייראה עמוד הפייסבוק של VIP MOTORS: פוסט כל יום, עם רכב אמיתי מהמגרש.</p>
+ <a href="/">← לאתר</a>
+</header>
+<main id="feed"></main>
+<footer>הפוסטים הם דוגמה בלבד ולא פורסמו. המחירים והפרטים לפי המודעות ביד2.</footer>
+<script>
+const IMG='https://img.yad2.co.il/Pic/';
+const POSTS=[
+{id:"p1",day:"יום ראשון",img:"202611/04/1_3/o/y2_1pa_010035_20261104180120",alt:"מרצדס GLC 300 קופה AMG 2024 שחורה",
+ txt:`⭐ מרצדס GLC 300 קופה AMG 2024
+
+יד ראשונה פרטית · 255 כ״ס · 4X4 · שחורה
+54,000 ק״מ, טסט עד 04/2027.
+
+💰 355,000 ₪ · גם בטרייד אין
+📍 פתח תקווה
+📞 053-7295646`},
+{id:"p2",day:"יום שני",img:"202612/12/1_8/o/y2_1pa_010213_20261212201456",alt:"צ'רי FX 2024 שחור",
+ txt:`כמעט חדש ✨ צ'רי FX 2024
+
+יד ראשונה פרטית · 29,000 ק״מ בלבד · 186 כ״ס
+ג'יפון מאובזר, במחיר של יד שנייה.
+
+💰 99,999 ₪ · אפשרויות מימון
+לפרטים 👇
+📞 053-7295646`},
+{id:"p3",day:"יום שלישי",img:"202612/03/1_8/o/y2_1pa_010537_20261203195740",alt:"יונדאי איוניק היברידית 2020 לבנה",
+ txt:`🔁 קנייה · מכירה · טרייד אין
+
+יש לכם רכב ורוצים להחליף? מביאים אותו אלינו ויוצאים עם רכב אחר.
+
+בתמונה: יונדאי איוניק היברידית 2020, בעלות פרטית
+💰 84,000 ₪
+
+📍 פתח תקווה · 📞 053-7295646`},
+{id:"p4",day:"יום רביעי",img:"202612/25/1_8/o/y2_1pa_010196_20261225163208",alt:"ב.מ.וו M235i 2020 שחורה",
+ txt:`🔥 חדש במלאי: ב.מ.וו M235i
+
+2020 · 306 כ״ס · 4X4 · שחורה
+יד שנייה פרטית, 84,000 ק״מ.
+
+💰 178,000 ₪
+מי שמבין – מבין.
+📞 053-7295646`},
+{id:"p5",day:"יום חמישי",img:"202611/11/1_8/o/y2_1pa_010709_20261111215607",alt:"יונדאי i10 2017 אדומה",
+ txt:`רכב ראשון? הנה הוא 🚗
+
+יונדאי i10 2017, אוטומטית
+71,000 ק״מ בלבד · יד שנייה פרטית
+
+💰 36,000 ₪
+
+כל הרכבים אצלנו מבעלות פרטית.
+סופ״ש נעים! 🙂
+📞 053-7295646`}
+];
+document.getElementById('feed').innerHTML=POSTS.map(p=>`<div class="day">${p.day}</div><article class="post" id="${p.id}"><div class="top"><div class="av" style="font-size:.7rem">VIP</div><div><b>VIP MOTORS</b><small>${p.day} · 🌐</small></div></div><div class="txt"></div><img loading="lazy" src="${IMG+p.img}.jpeg" alt="${p.alt}"><div class="acts"><span>👍 לייק</span><span>💬 תגובה</span><span>↗ שיתוף</span></div></article>`).join('');
+POSTS.forEach(p=>document.querySelector('#'+p.id+' .txt').textContent=p.txt);
+</script>
+</body>
+</html>
